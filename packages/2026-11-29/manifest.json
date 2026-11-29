@@ -1,0 +1,65 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-11-29",
+  "status": "ready",
+  "cutoff": "2026-11-29T19:33:28.777381+08:00",
+  "created_at": "2026-11-29T19:37:18.574579+08:00",
+  "input_fingerprint": "66ef6a9a404c0c3da533656d6dd0016a736e2cd28bae45558dbdd6839472a98b",
+  "input_counts": {
+    "records": 3786,
+    "incremental": 1198,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 93,
+  "source_counts": {
+    "alibaba_qwen": 4,
+    "deepseek": 2,
+    "kimi": 1,
+    "minimax": 1,
+    "stepfun": 1,
+    "unitree": 1,
+    "github_repository": 1,
+    "hf_papers": 3,
+    "simon_willison": 2,
+    "yahoo_finance": 8,
+    "betalist": 4,
+    "follow_builders": 21,
+    "hn_show": 15,
+    "product_hunt": 2,
+    "sam_altman": 3,
+    "36kr": 5,
+    "ithome": 8,
+    "techcrunch_ai": 3,
+    "the_decoder": 8
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 259,
+    "excluded_source": 837,
+    "deferred_by_per_source_budget": 9
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "d674bc8197083e837d9062a55a98b6044b456986f1c53d61d3a2c8561ce1fbab",
+      "bytes": 84505
+    },
+    "source_status.json": {
+      "sha256": "6618708fdb979051492b6f0778cf897b2b0db8294ae223e5f36d6dba9f5519e3",
+      "bytes": 32705
+    },
+    "digest-pointer.json": {
+      "sha256": "857ff415f7ff09936977b2d0cd8358418ea68b5cc9fdbc18fbcf603cf931eabf",
+      "bytes": 414
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
