@@ -1,0 +1,90 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-01",
+  "status": "ready",
+  "cutoff": "2026-12-01T18:03:26.261406+08:00",
+  "created_at": "2026-12-01T18:11:43.380594+08:00",
+  "input_fingerprint": "cb210bdcc4b49435af2c54a883d5b8135e01f1333f98f2aeaf1984b469125054",
+  "input_counts": {
+    "records": 5403,
+    "incremental": 3182,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 198,
+  "source_counts": {
+    "agibot": 2,
+    "alibaba_qwen": 1,
+    "baidu": 1,
+    "bytedance_seed": 1,
+    "claude_articles": 2,
+    "deepseek": 1,
+    "gemini_blog": 2,
+    "google_research": 1,
+    "kimi": 1,
+    "kuaishou_kling": 1,
+    "microsoft_research": 1,
+    "minimax": 1,
+    "nvidia_blog": 9,
+    "nvidia_technical": 1,
+    "openai_news": 3,
+    "stepfun": 1,
+    "tencent_hunyuan": 2,
+    "unitree": 1,
+    "xiaomi_mimo": 1,
+    "arxiv": 12,
+    "claude_code_releases": 1,
+    "github_changelog": 5,
+    "github_repository": 7,
+    "github_trending": 1,
+    "hf_blog": 5,
+    "hf_papers": 12,
+    "hkexnews": 2,
+    "nvidia_ir": 8,
+    "sec_edgar": 7,
+    "simon_willison": 2,
+    "betalist": 7,
+    "dario_amodei": 1,
+    "follow_builders": 23,
+    "hn_show": 15,
+    "one_useful_thing": 1,
+    "product_hunt": 1,
+    "sam_altman": 9,
+    "waytoagi": 5,
+    "yc_launch": 1,
+    "36kr": 9,
+    "ithome": 12,
+    "kazike_wechat": 1,
+    "techcrunch_ai": 12,
+    "the_decoder": 6
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 280,
+    "excluded_source": 1391,
+    "deferred_by_per_source_budget": 1313
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "e59dc78cf50ea2eac786a969f0f0c256add54fab1c369fa9c4ed6d02fd38c95b",
+      "bytes": 177317
+    },
+    "source_status.json": {
+      "sha256": "8fde8248e14278e3793102df8fc281b67faea5d2324857465f4806317561a467",
+      "bytes": 32765
+    },
+    "digest-pointer.json": {
+      "sha256": "8ec14db7aa780c954a7d1d5b9c77fab42845cd163a8aa5bccaf1dba84fbcf4b2",
+      "bytes": 414
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
