@@ -1,0 +1,24 @@
+{
+  "schema_version": "daily-publication/1",
+  "status": "ready",
+  "publication_date": "2026-12-04",
+  "digest_path": "2026-12-04.md",
+  "digest_sha256": "a3e1be10f0fb4cb97b5ecfe2732986c581b607b6808d13bd224008ebbc836a0d",
+  "digest_commit": "45b9a3980c6a28e942d4bbd51270d26e4284f2b2",
+  "source_date": "2026-12-03",
+  "source_cutoff": "2026-12-03T18:03:45.220034+08:00",
+  "source_commit_sha": "98e868dfac29f711719aa8625658810ebb09365f",
+  "source_package_path": "packages/2026-12-03/",
+  "source_manifest_sha256": "52996391ed77c55478bafb8a9f6656919db968c65fa5d9347e9d2c7efb8a4727",
+  "source_role": "frozen_validated_package",
+  "collection_created": false,
+  "relationship": "publication_date 是北京时间早报发布日；source_date 与 source_cutoff 是前一晚已验证的冻结日包，不是新采集。",
+  "coverage": {
+    "clean_incremental_count": 205,
+    "incremental_lines": 205,
+    "source_status_count": 83
+  },
+  "lag_over_36h": false,
+  "lag_hours": 13.1746,
+  "lag_notice": null
+}
