@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-04",
+  "status": "archived",
+  "digest_path": "2026-12-04.md",
+  "commit_sha": "41dd8fc32ba2810ff33deb94a977a36914c97fc5",
+  "sha256": "a3e1be10f0fb4cb97b5ecfe2732986c581b607b6808d13bd224008ebbc836a0d",
+  "relationship": "existing_same_calendar_date_remix; not generated from this later collection package",
+  "digest_cutoff": null,
+  "collection_cutoff": "2026-12-04T18:01:58.883190+08:00"
+}
