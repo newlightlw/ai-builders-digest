@@ -1,0 +1,80 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-05",
+  "status": "ready",
+  "cutoff": "2026-12-05T18:08:36.617849+08:00",
+  "created_at": "2026-12-05T18:13:43.795852+08:00",
+  "input_fingerprint": "07c92e41ca8e940df4f990509a64704cc60cbfe68df7a2017ccf1cb536e255e1",
+  "input_counts": {
+    "records": 6372,
+    "incremental": 1659,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 156,
+  "source_counts": {
+    "alibaba_qwen": 1,
+    "baidu": 1,
+    "google_research": 1,
+    "kimi": 1,
+    "minimax": 4,
+    "nvidia_blog": 1,
+    "nvidia_technical": 4,
+    "openai_news": 2,
+    "stepfun": 1,
+    "tencent_hunyuan": 1,
+    "tesla_ir": 1,
+    "unitree": 2,
+    "arxiv": 1,
+    "claude_code_releases": 1,
+    "github_changelog": 11,
+    "github_repository": 10,
+    "github_trending": 7,
+    "hf_blog": 1,
+    "hf_papers": 8,
+    "hkexnews": 6,
+    "sec_edgar": 3,
+    "simon_willison": 4,
+    "betalist": 3,
+    "follow_builders": 25,
+    "hn_show": 15,
+    "product_hunt": 3,
+    "sam_altman": 3,
+    "waytoagi": 3,
+    "36kr": 5,
+    "ithome": 14,
+    "techcrunch_ai": 5,
+    "the_decoder": 7,
+    "xiaohongshu_tech_wechat": 1
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 258,
+    "excluded_source": 1216,
+    "deferred_by_per_source_budget": 28,
+    "exact_identity_duplicate": 1
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "2c5dc79f1eb36ec54aa5831ff39aace51020b0aafa5b8e430e6bd61db1345f48",
+      "bytes": 138731
+    },
+    "source_status.json": {
+      "sha256": "d3fd705547504c465abcbb9cc5b6a42c2272d0c7313f30967a1a96c45237302f",
+      "bytes": 32742
+    },
+    "digest-pointer.json": {
+      "sha256": "6aa057636874cfcbd8614bf4f575500b3e5db231840c5d888e14390217383c04",
+      "bytes": 414
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
