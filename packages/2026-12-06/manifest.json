@@ -1,0 +1,66 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-06",
+  "status": "ready",
+  "cutoff": "2026-12-06T18:00:30.800071+08:00",
+  "created_at": "2026-12-06T18:04:36.315084+08:00",
+  "input_fingerprint": "a85956bacb92ec4338147c427e5b3dfeb1511ea8843f71fa599cfe9482cddeab",
+  "input_counts": {
+    "records": 4954,
+    "incremental": 1162,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 101,
+  "source_counts": {
+    "alibaba_qwen": 2,
+    "anthropic_news": 1,
+    "baidu": 2,
+    "deepseek": 1,
+    "kimi": 1,
+    "minimax": 2,
+    "openai_news": 1,
+    "unitree": 1,
+    "github_repository": 10,
+    "github_trending": 5,
+    "hf_papers": 3,
+    "simon_willison": 4,
+    "betalist": 1,
+    "follow_builders": 23,
+    "hn_show": 15,
+    "sam_altman": 1,
+    "36kr": 3,
+    "ithome": 11,
+    "techcrunch_ai": 2,
+    "the_decoder": 12
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 204,
+    "excluded_source": 853,
+    "deferred_by_per_source_budget": 4
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "8cc39f78e5af0af1399d10180866413c6bd8a010fd871aef153bc0c9966d7382",
+      "bytes": 89976
+    },
+    "source_status.json": {
+      "sha256": "cd0afa5d6b7a96083499ba4ea8a5b6ecab02f217e19d969306d254720640729f",
+      "bytes": 32741
+    },
+    "digest-pointer.json": {
+      "sha256": "a8a69ab40616cac91d5991b7a07b549632db78507a11831309e021ce368fa839",
+      "bytes": 414
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
