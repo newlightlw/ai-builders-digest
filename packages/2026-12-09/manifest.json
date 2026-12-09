@@ -1,0 +1,79 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-09",
+  "status": "ready",
+  "cutoff": "2026-12-09T18:05:17.532420+08:00",
+  "created_at": "2026-12-09T18:21:47.855063+08:00",
+  "input_fingerprint": "1c7f0456e7e0a02b88e8697ca29b76f0b10be0210db4c00e918ed9b1f145d4b6",
+  "input_counts": {
+    "records": 8922,
+    "incremental": 5027,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 187,
+  "source_counts": {
+    "anthropic_news": 2,
+    "boston_dynamics": 4,
+    "claude_articles": 3,
+    "deepmind": 1,
+    "gemini_blog": 3,
+    "google_research": 1,
+    "nvidia_blog": 1,
+    "nvidia_technical": 6,
+    "openai_news": 3,
+    "tesla_ir": 1,
+    "arxiv": 12,
+    "claude_code_releases": 1,
+    "github_changelog": 5,
+    "github_repository": 8,
+    "github_trending": 7,
+    "hf_blog": 1,
+    "hf_papers": 12,
+    "hkexnews": 2,
+    "sec_edgar": 13,
+    "simon_willison": 7,
+    "yahoo_finance": 7,
+    "betalist": 1,
+    "follow_builders": 25,
+    "hn_show": 15,
+    "product_hunt": 4,
+    "sam_altman": 7,
+    "yc_launch": 2,
+    "36kr": 7,
+    "ithome": 6,
+    "techcrunch_ai": 13,
+    "the_decoder": 6,
+    "xiaohongshu_tech_wechat": 1
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 347,
+    "excluded_source": 1528,
+    "deferred_by_per_source_budget": 2964,
+    "exact_identity_duplicate": 1
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "62a25727cf0c71247e890b02732f12a1e40f059811b28fb1a35afc3196914e20",
+      "bytes": 168055
+    },
+    "source_status.json": {
+      "sha256": "1a34f15ba55576c3fc7629332799828f32fa0a14b6a43d5685147c5020f9e0b8",
+      "bytes": 32783
+    },
+    "digest-pointer.json": {
+      "sha256": "a1b2ca1e30071f477f8113ee2a5b07be6bc242a113aa0784741256be3e5d3cb8",
+      "bytes": 309
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
