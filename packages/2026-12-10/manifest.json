@@ -1,0 +1,82 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-10",
+  "status": "ready",
+  "cutoff": "2026-12-10T18:00:36.665552+08:00",
+  "created_at": "2026-12-10T20:50:42.307399+08:00",
+  "input_fingerprint": "048b8e464cccc9a568ebc7f6a951e829aaf4dda2d9b38f2883c36067838d1676",
+  "input_counts": {
+    "records": 3706,
+    "incremental": 1444,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 193,
+  "source_counts": {
+    "alibaba_qwen": 10,
+    "baidu": 3,
+    "claude_articles": 3,
+    "deepseek": 1,
+    "gemini_blog": 2,
+    "kuaishou_kling": 1,
+    "minimax": 2,
+    "nvidia_technical": 1,
+    "openai_news": 3,
+    "tencent_hunyuan": 1,
+    "unitree": 9,
+    "xiaomi_mimo": 1,
+    "arxiv": 12,
+    "claude_code_releases": 1,
+    "github_changelog": 3,
+    "github_repository": 10,
+    "github_trending": 6,
+    "hf_blog": 4,
+    "hf_papers": 12,
+    "hkexnews": 2,
+    "sec_edgar": 5,
+    "simon_willison": 6,
+    "yahoo_finance": 6,
+    "betalist": 1,
+    "follow_builders": 25,
+    "futuretools": 1,
+    "hn_show": 15,
+    "product_hunt": 5,
+    "sam_altman": 2,
+    "yc_launch": 1,
+    "36kr": 7,
+    "ithome": 11,
+    "kazike_wechat": 1,
+    "techcrunch_ai": 12,
+    "the_decoder": 7,
+    "xiaohongshu_tech_wechat": 1
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 305,
+    "excluded_source": 158,
+    "deferred_by_per_source_budget": 788
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "5db6eefd54c2cc050364378d1e65aac4090649928f8eaeb67f073219c63fca83",
+      "bytes": 171481
+    },
+    "source_status.json": {
+      "sha256": "06458539657314e106585b8188ba4ea464836d095551147632de86305bd3595a",
+      "bytes": 32686
+    },
+    "digest-pointer.json": {
+      "sha256": "8792ac1b2c875940065f863e1baf29fda604b8f4f1ba43f02ad74888513d2690",
+      "bytes": 309
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
