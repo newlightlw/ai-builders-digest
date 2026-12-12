@@ -1,0 +1,79 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-12",
+  "status": "ready",
+  "cutoff": "2026-12-12T18:00:15.979973+08:00",
+  "created_at": "2026-12-12T18:04:35.665044+08:00",
+  "input_fingerprint": "1734c730916616b98c511b8dfa2d9feb37a4e12b28cea0d57eb733a477a37dab",
+  "input_counts": {
+    "records": 6340,
+    "incremental": 1635,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 147,
+  "source_counts": {
+    "agibot": 1,
+    "alibaba_qwen": 4,
+    "baidu": 2,
+    "claude_articles": 1,
+    "deepmind": 1,
+    "deepseek": 1,
+    "gemini_blog": 1,
+    "google_research": 1,
+    "kimi": 1,
+    "kuaishou_kling": 1,
+    "microsoft_ai": 1,
+    "minimax": 1,
+    "nvidia_technical": 1,
+    "openai_news": 2,
+    "unitree": 2,
+    "claude_code_releases": 1,
+    "github_changelog": 2,
+    "github_repository": 6,
+    "github_trending": 4,
+    "hf_blog": 2,
+    "hf_papers": 7,
+    "hkexnews": 4,
+    "sec_edgar": 15,
+    "simon_willison": 3,
+    "betalist": 4,
+    "follow_builders": 25,
+    "hn_show": 15,
+    "product_hunt": 5,
+    "sam_altman": 7,
+    "36kr": 6,
+    "ithome": 11,
+    "techcrunch_ai": 3,
+    "the_decoder": 6
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 263,
+    "excluded_source": 1196,
+    "deferred_by_per_source_budget": 29
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "c0ada49d0a34cefc0cc21af7a6a49bfc008e7b39c356ef660ab884ee55d9735c",
+      "bytes": 129671
+    },
+    "source_status.json": {
+      "sha256": "4aa4b456c3b9018df31de3023a3b88af2e853d31c120166770cfff2584f5c73d",
+      "bytes": 32747
+    },
+    "digest-pointer.json": {
+      "sha256": "01344f52751eddadaed99291698299b6531af782745a094ea6dce1ef7818272a",
+      "bytes": 309
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
