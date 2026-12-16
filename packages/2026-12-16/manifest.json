@@ -1,0 +1,84 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-16",
+  "status": "ready",
+  "cutoff": "2026-12-16T18:04:16.373377+08:00",
+  "created_at": "2026-12-16T18:15:18.938880+08:00",
+  "input_fingerprint": "52232e9fdab1c365629b0de508ba193834d92c2cf7a897db5bc86711060c4bbe",
+  "input_counts": {
+    "records": 6610,
+    "incremental": 2817,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 209,
+  "source_counts": {
+    "alibaba_qwen": 9,
+    "anthropic_news": 2,
+    "baidu": 2,
+    "claude_articles": 2,
+    "deepmind": 3,
+    "deepseek": 2,
+    "gemini_blog": 4,
+    "google_research": 1,
+    "kimi": 1,
+    "minimax": 4,
+    "nvidia_technical": 2,
+    "openai_news": 4,
+    "tencent_hunyuan": 1,
+    "tesla_ir": 1,
+    "xiaomi_mimo": 1,
+    "arxiv": 12,
+    "claude_code_releases": 1,
+    "github_changelog": 14,
+    "github_repository": 9,
+    "github_trending": 1,
+    "hf_blog": 5,
+    "hf_papers": 12,
+    "hkexnews": 3,
+    "sec_edgar": 3,
+    "simon_willison": 6,
+    "yahoo_finance": 14,
+    "betalist": 3,
+    "follow_builders": 25,
+    "hn_show": 15,
+    "product_hunt": 6,
+    "sam_altman": 2,
+    "yc_launch": 1,
+    "36kr": 6,
+    "ithome": 9,
+    "kazike_wechat": 1,
+    "techcrunch_ai": 11,
+    "the_decoder": 11
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 329,
+    "excluded_source": 1500,
+    "deferred_by_per_source_budget": 777,
+    "exact_identity_duplicate": 2
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "125b7ece203d0cca836f33186837380350adef5a677241522ff9f8daf9019466",
+      "bytes": 188539
+    },
+    "source_status.json": {
+      "sha256": "b42ea4c754ecc4f5f501755b03d3c4035346b919a6e289c114ba229ca5bb856d",
+      "bytes": 32702
+    },
+    "digest-pointer.json": {
+      "sha256": "b155d637f0087767497a18c18009716a46b22a2b1e348c57b7db1ec055eddca4",
+      "bytes": 309
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
