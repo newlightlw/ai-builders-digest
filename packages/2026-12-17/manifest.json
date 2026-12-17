@@ -1,0 +1,86 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-17",
+  "status": "ready",
+  "cutoff": "2026-12-17T18:01:16.429908+08:00",
+  "created_at": "2026-12-17T18:09:48.172347+08:00",
+  "input_fingerprint": "213565c3d4f6b530d5d15b05c123545dec4e8423ef8ec981c70d7c68dec1e7eb",
+  "input_counts": {
+    "records": 7355,
+    "incremental": 2722,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 214,
+  "source_counts": {
+    "agibot": 5,
+    "alibaba_qwen": 4,
+    "anthropic_news": 1,
+    "baidu": 3,
+    "boston_dynamics": 4,
+    "claude_articles": 4,
+    "deepmind": 2,
+    "gemini_blog": 2,
+    "google_research": 2,
+    "kimi": 1,
+    "minimax": 1,
+    "nvidia_technical": 3,
+    "openai_news": 3,
+    "tencent_hunyuan": 1,
+    "tesla_ir": 1,
+    "xiaomi_mimo": 1,
+    "arxiv": 12,
+    "claude_code_releases": 3,
+    "github_changelog": 8,
+    "github_repository": 4,
+    "github_trending": 5,
+    "hf_blog": 2,
+    "hf_papers": 12,
+    "hkexnews": 4,
+    "sec_edgar": 13,
+    "simon_willison": 3,
+    "yahoo_finance": 14,
+    "betalist": 8,
+    "follow_builders": 25,
+    "futuretools": 1,
+    "hn_show": 15,
+    "product_hunt": 4,
+    "sam_altman": 5,
+    "yc_launch": 3,
+    "36kr": 7,
+    "ithome": 10,
+    "techcrunch_ai": 8,
+    "the_decoder": 8,
+    "xiaohongshu_tech_wechat": 2
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 339,
+    "excluded_source": 1491,
+    "deferred_by_per_source_budget": 677,
+    "exact_identity_duplicate": 1
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "1fbd6a2a2328026587afaf28f376b151735b9e7dc846956bbedd513b4536bde9",
+      "bytes": 192134
+    },
+    "source_status.json": {
+      "sha256": "4d43fb704d6fb381b524cb9add77c2458f4cc9ff264d195ac693d6aac720f481",
+      "bytes": 32736
+    },
+    "digest-pointer.json": {
+      "sha256": "66ddaafcf38c7d89c262f3d9b785d46671a399377f929df969dba9385d46b8a1",
+      "bytes": 309
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
