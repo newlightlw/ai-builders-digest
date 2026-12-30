@@ -1,0 +1,75 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-30",
+  "status": "ready",
+  "cutoff": "2026-12-30T18:00:24.443328+08:00",
+  "created_at": "2026-12-30T18:08:49.202912+08:00",
+  "input_fingerprint": "b2472df219ee7bc83a7032439cc7a3da882cd2d7e6790c1aa1aa2acb7067a68f",
+  "input_counts": {
+    "records": 5782,
+    "incremental": 2487,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 157,
+  "source_counts": {
+    "alibaba_qwen": 5,
+    "baidu": 2,
+    "bytedance_seed": 1,
+    "deepseek": 1,
+    "gemini_blog": 2,
+    "kimi": 2,
+    "minimax": 2,
+    "tencent_hunyuan": 1,
+    "unitree": 1,
+    "xiaomi_mimo": 1,
+    "arxiv": 12,
+    "github_repository": 2,
+    "github_trending": 3,
+    "hf_papers": 12,
+    "hkexnews": 1,
+    "sec_edgar": 11,
+    "simon_willison": 3,
+    "yahoo_finance": 5,
+    "betalist": 5,
+    "follow_builders": 24,
+    "hn_show": 15,
+    "product_hunt": 3,
+    "sam_altman": 6,
+    "36kr": 12,
+    "ithome": 13,
+    "kazike_wechat": 1,
+    "techcrunch_ai": 3,
+    "the_decoder": 7,
+    "xiaohongshu_tech_wechat": 1
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 304,
+    "excluded_source": 1401,
+    "deferred_by_per_source_budget": 625
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "741912ba42b2c61733b4e9170a932c142a39c96396e460a5010823c60c7006c6",
+      "bytes": 137689
+    },
+    "source_status.json": {
+      "sha256": "f5b370af59f1e344678d9ae9622913a28875fca33925329ac9b55aa8abae985d",
+      "bytes": 32689
+    },
+    "digest-pointer.json": {
+      "sha256": "97aa6b46874cce58ec0687293afd6daea7316b522cc08abd83213d62c9892c8c",
+      "bytes": 309
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
