@@ -1,0 +1,70 @@
+{
+  "schema_version": "clean-daily-package/1",
+  "date": "2026-12-31",
+  "status": "ready",
+  "cutoff": "2026-12-31T21:55:40.354856+08:00",
+  "created_at": "2026-12-31T22:00:16.496109+08:00",
+  "input_fingerprint": "6d1fe653d51f076a6178576e2e9d0a63b48f569b42e9955cf4ba9f7b16cb68ad",
+  "input_counts": {
+    "records": 6655,
+    "incremental": 2813,
+    "sources": 83
+  },
+  "retained_source_count": 61,
+  "excluded_source_count": 22,
+  "clean_incremental_count": 117,
+  "source_counts": {
+    "agibot": 3,
+    "alibaba_qwen": 4,
+    "baidu": 1,
+    "kimi": 1,
+    "minimax": 2,
+    "unitree": 2,
+    "arxiv": 12,
+    "github_repository": 1,
+    "github_trending": 4,
+    "hf_papers": 12,
+    "hkexnews": 2,
+    "sec_edgar": 1,
+    "simon_willison": 1,
+    "betalist": 4,
+    "follow_builders": 20,
+    "futuretools": 1,
+    "hn_show": 15,
+    "product_hunt": 2,
+    "sam_altman": 6,
+    "36kr": 7,
+    "ithome": 6,
+    "techcrunch_ai": 1,
+    "the_decoder": 9
+  },
+  "filtered_counts": {
+    "no_explicit_ai_signal_in_title": 353,
+    "navigation_or_shared_listing": 3,
+    "excluded_source": 1666,
+    "deferred_by_per_source_budget": 674
+  },
+  "input_export_validation": "PASS",
+  "files": {
+    "incremental.jsonl": {
+      "sha256": "74381bff6e3db9807f2f08b7f2f64ecfa386eae44ef8fec16b4d3aeb5408d3c2",
+      "bytes": 101815
+    },
+    "source_status.json": {
+      "sha256": "99a3c13645ee5988ea54e18c5eceab98a470691504ce7e609ef877960d080724",
+      "bytes": 32629
+    },
+    "digest-pointer.json": {
+      "sha256": "9ebc7535bc1b0e2a8dacf10fa066db70b6342ea377bda45e27db3aa4b5e93f3b",
+      "bytes": 309
+    }
+  },
+  "limitations": [
+    "首次入库不等于今日发布",
+    "精确URL/arXiv归组不等于事件语义去重",
+    "标题过滤及每源预算是编辑召回策略，不能保证完整或事实正确",
+    "榜单、产品收录、发现、发布、更新和抓取时间各自保留",
+    "X转录不代表全量点赞或转发",
+    "现有remix归档与新资料包的时间边界不同"
+  ]
+}
