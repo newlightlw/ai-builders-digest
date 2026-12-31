@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "status": "ready",
-  "commit_sha": "e3aaa83e4766ef3d753d2e0056b1549ac574c84c",
+  "commit_sha": "b875a0592960e41643800dd13ecee3b747174f2e",
   "digest_path": null,
-  "package_path": "packages/2026-12-30/",
-  "cutoff": "2026-12-30T18:00:24.443328+08:00"
+  "package_path": "packages/2026-12-31/",
+  "cutoff": "2026-12-31T21:55:40.354856+08:00"
 }
