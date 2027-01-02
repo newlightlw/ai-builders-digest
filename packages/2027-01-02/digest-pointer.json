@@ -1,0 +1,10 @@
+{
+  "date": "2027-01-02",
+  "status": "pending_editor",
+  "digest_path": null,
+  "commit_sha": null,
+  "sha256": null,
+  "relationship": "existing_same_calendar_date_remix; not generated from this later collection package",
+  "digest_cutoff": null,
+  "collection_cutoff": "2027-01-02T18:35:43.216471+08:00"
+}
